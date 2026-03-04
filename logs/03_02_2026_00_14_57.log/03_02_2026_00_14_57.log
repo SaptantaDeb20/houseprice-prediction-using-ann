@@ -1,0 +1,22 @@
+[2026-03-02 00:15:02,433] 21 root - INFO - Started data preprocessing.
+[2026-03-02 00:15:02,437] 25 root - INFO - Data loaded successfully.
+[2026-03-02 00:15:02,438] 30 root - INFO - Features and target variable separated.
+[2026-03-02 00:15:02,439] 36 root - INFO - Data split into training and testing sets.
+[2026-03-02 00:15:02,443] 42 root - INFO - Data scaled using StandardScaler.
+[2026-03-02 00:15:02,453] 51 root - INFO - Preprocessed data saved successfully.
+[2026-03-02 00:15:02,453] 63 root - INFO - Started building ANN model.
+[2026-03-02 00:15:02,519] 72 root - INFO - ANN model built successfully.
+[2026-03-02 00:15:02,519] 82 root - INFO - Started compiling ANN model.
+[2026-03-02 00:15:02,525] 84 root - INFO - ANN model compiled successfully.
+[2026-03-02 00:15:02,525] 94 root - INFO - Started training ANN model.
+[2026-03-02 00:15:07,957] 96 root - INFO - ANN model trained successfully.
+[2026-03-02 00:15:07,957] 106 root - INFO - Starting model evaluation
+[2026-03-02 00:15:08,072] 115 root - INFO - Model Evaluation - MSE: 14.909282987128202, R2 Score: 0.7966928427170681
+[2026-03-02 00:15:08,072] 129 root - INFO - Saving trained model
+[2026-03-02 00:15:08,072] 83 absl - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+[2026-03-02 00:15:08,095] 131 root - INFO - Model saved successfully
+[2026-03-02 00:15:08,095] 140 root - INFO - Saving predictions
+[2026-03-02 00:15:08,097] 152 root - INFO - Predictions saved successfully
+[2026-03-02 00:15:08,097] 161 root - INFO - Saving training loss plot
+[2026-03-02 00:15:09,497] 174 root - INFO - Training loss plot saved
+[2026-03-02 00:15:09,498] 198 root - INFO - House Price ANN pipeline completed successfully
